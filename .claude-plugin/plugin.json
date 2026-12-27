@@ -1,0 +1,8 @@
+{
+  "name": "rule-ledger",
+  "version": "0.1.0",
+  "description": "Append-only rules for AI agents, with a short generated summary.",
+  "author": { "name": "Ali Elmalı" },
+  "license": "MIT",
+  "keywords": ["rules", "memory", "governance"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "rule-ledger",
+  "owner": {
+    "name": "Ali Elmalı"
+  },
+  "plugins": [
+    {
+      "name": "rule-ledger",
+      "source": "./",
+      "description": "Append-only rules for AI agents, with a short generated summary."
+    }
+  ],
+  "description": "Append-only rules for AI agents."
+}
