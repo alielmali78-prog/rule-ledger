@@ -44,6 +44,17 @@ python3 rule_ledger.py check
 
 `check` exits with 1 when something is wrong, so it can run in CI. See [examples/rules](examples/rules) for the result.
 
+### Stop a bad edit before it is committed
+
+Save this as `.git/hooks/pre-commit` in your project, then run `chmod +x .git/hooks/pre-commit`:
+
+```
+#!/bin/sh
+exec python3 rule_ledger.py check
+```
+
+If somebody edited the summary by hand, the commit stops and the check says why. Git does not share hooks when a repo is cloned, so run `check` in CI too. Thanks to Brandon Jewell for the idea.
+
 For agents without skills, add this to `AGENTS.md` or your own instructions file:
 
 ```
